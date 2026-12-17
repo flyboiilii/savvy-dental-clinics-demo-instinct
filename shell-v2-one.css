@@ -47,8 +47,14 @@ nav[class*="fixed inset-x-0 bottom-0"]{display:none!important}
 
 /* before and after: three pairs, labels under each image */
 .case-gallery{grid-template-columns:1fr; gap:1.4rem}
-@media (min-width:900px){.case-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 .case-pair{background:transparent; gap:10px; overflow:visible; border-radius:0; align-items:start}
 .pair img{border-radius:14px; display:block}
 .pair-label{display:block; margin-top:7px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
 html[dir="rtl"] .pair-label{letter-spacing:0}
+
+/* desktop: one pair per row, capped so each image stays legible */
+@media(min-width:820px){
+  .case-gallery{grid-template-columns:1fr; max-width:920px}
+  .case-pair{max-width:920px}
+}
