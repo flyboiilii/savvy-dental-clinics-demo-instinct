@@ -2,7 +2,7 @@
 
 A bilingual preview (English at `/`, Arabic at `/ar`) for Savvy Dental Clinics, Al Wurud, Riyadh. The build has stood down; this file records what the repository holds so the next person to open it starts from Savvy's own values.
 
-The README this replaces belonged to Bin Aamer Dental Center, Fujairah — its address, coordinates, place ID, phones, hours and Instagram — inherited from a copied working tree. None of that belongs to this clinic and none of it is used here.
+The README this replaces belonged to a different clinic in Fujairah — its address, coordinates, place ID, phones, hours and Instagram — inherited from a copied working tree. None of those values belong to this clinic and none of them are used here.
 
 ## Values in this repository
 
