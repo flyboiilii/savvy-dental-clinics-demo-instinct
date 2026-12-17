@@ -1,49 +1,32 @@
-# Bin Aamer Dental Center — unofficial website preview
+# Savvy Dental Clinics — website preview (stood down)
 
-A bilingual preview site (English at `/`, Arabic at `/ar`) for Bin Aamer Dental Center, Mraisheed, Fujairah. Made for the clinic's review. Not the clinic's official site, not indexed.
+A bilingual preview (English at `/`, Arabic at `/ar`) for Savvy Dental Clinics, Al Wurud, Riyadh. The build has stood down; this file records what the repository holds so the next person to open it starts from Savvy's own values.
 
-## Facts and sources (all checked 13 December 2026)
+The README this replaces belonged to Bin Aamer Dental Center, Fujairah — its address, coordinates, place ID, phones, hours and Instagram — inherited from a copied working tree. None of that belongs to this clinic and none of it is used here.
 
-| Fact on the site | Value used | Source |
+## Values in this repository
+
+| Fact | Value used | Where it came from |
 | --- | --- | --- |
-| Trading name | Bin Aamer Dental Center / مركز بن عامر لطب الأسنان | The clinic's own Instagram profile name, the WhatsApp Business profile name and the reception wall sign. Google's listing says "Bin Aamer Dental عيادة بن عامر للاسنان"; the clinic's own form is used, as instructed |
-| Wordmark | Bin Aamer / Dental Center / بن عامر / لطب الأسنان | Logo on the Instagram profile picture and the gold wall sign |
-| City | Fujairah | Google listing |
-| Address | Office 309, 3rd floor, Emirates Islamic Bank building, Mraisheed, Fujairah | Google listing address field, plus the clinic's own Instagram bio («مصرف الامارات الاسلامي ، الطابق 309,3») |
-| Landmark note | "inside the Emirates Islamic Bank building … take the lift to the third floor" | Derived from the address: the clinic is on the third floor of a bank building, which patients need spelled out |
-| Coordinates / map | 25.1214843, 56.3373744 | Google listing, place ID ChIJrXmvWWH59D4RHOHYwd3GcYE |
-| WhatsApp | +971 50 559 7726 (0505597726) | Instagram bio; `wa.me/971505597726` resolves to the profile "Bin Aamer Dental Center \| مركز بن عامر لطب الأسنان" |
-| Landline | +971 9 238 7123 | Google listing and Instagram bio |
-| Hours | Sat to Thu 11:00 AM–8:30 PM, closed Friday | Google listing hours panel |
-| Google rating | 4.9 from 414 reviews | Google listing |
-| Treatments | Orthodontics, gum treatment (periodontist), fluoride | The clinic's own Instagram highlight titles: تقويم الأسنان, أخصائي اللثة, Flouride |
-| Instagram | instagram.com/binaamer_dental_ | The clinic's own profile |
+| Name | Savvy Dental Clinics | The clinic's Google listing |
+| District and city | Al Wurud, Riyadh | Google listing |
+| Address | Al Urubah Road, Al Wurud, Riyadh 12252 | Google listing address field |
+| Phone | +966 9200 05796 (920005796) | Google listing phone field; a unified Saudi number |
+| WhatsApp | wa.me/966539004407 | The number the build's WhatsApp button uses |
+| Google place ID | ChIJcUjZQN0CLz4RtQivf81A-Dg | Google listing, as carried by this build |
+| Map embed coordinate | 24.7197528, 46.6885414 | Carried by this build's map iframe |
+| Hours | 10:00–22:00, with 10:00–18:00 and 10:00–19:00 on the shorter days | Google listing hours panel, as carried by this build |
+| Instagram | instagram.com/savvydental_riyadh | The clinic's own profile |
 
-Google Maps place: https://www.google.com/maps/search/?api=1&query=Bin+Aamer+Dental+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A8%D9%86+%D8%B9%D8%A7%D9%85%D8%B1+%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86&query_place_id=ChIJrXmvWWH59D4RHOHYwd3GcYE
+Google Maps place: <https://www.google.com/maps/place/?q=place_id:ChIJcUjZQN0CLz4RtQivf81A-Dg>
 
-### Treatments: the clinic's own three, nothing more
+## What to re-check before reusing this tree
 
-The treatment section carries only the three services the clinic publishes itself in its Instagram highlights. Implants, veneers, whitening, crowns and root canals are absent: nothing the clinic controls names them. The general education sections (orthodontics month by month, gum health stage by stage) are labelled on the page as general education, not as this clinic's services or results.
+- **The place ID and the coordinate.** Both came from this build rather than from a fresh read of the listing, and the file they arrived in was another clinic's. Open Savvy's listing, confirm the place ID, and pin the map from the listing's own coordinates. Record the date you read them.
+- **The hours.** Confirm the exact split of the shorter days against the listing before the page goes back up.
+- **The map pin itself.** The embed is coordinate-pinned, which is the right form, but the pin's own label has not been read in a browser on this build.
 
-### Doctors: no roster
+## Build notes
 
-The clinic publishes no doctor list. A before/after orthodontics graphic the clinic posted to its Google listing credits Dr Shilpa Dineshan, but that is a single case caption, not a roster, so no doctors section is built and the case graphic is not reused.
-
-### Deliberately left out
-
-- **Prices.** None published anywhere.
-- **Patient cases and review quotes.** The clinic's case graphic and its reviews are not reused on the page.
-- **Facebook, email.** None published by the clinic.
-
-## Illustrations and photography
-
-The hero photograph and the two photos in the "Inside the clinic" band are the clinic's own photographs from its public Google listing (reception and a treatment room), captioned on the page as exactly that. No stock photography is used. Before/after pairs are generated illustrations, captioned as illustrations. 3D explainers use the template's models.
-
-## Build
-
-```
-npm install
-npm run build   # static export into out/
-```
-
-Base path is `/binaamer-dental-center-demo-instinct`, matching the repository name on GitHub Pages.
+- The CDN in front of GitHub Pages caches by path: change a CSS, JS or image file and rename it, or the old bytes stay live.
+- Arabic route rules used across these builds: Arabic-Indic numerals in prose, Latin digits only for phone numbers and plus codes, and every numeral run inside a `.nw` span.
